@@ -41,7 +41,7 @@ export default function SchematicDiagram() {
             y1={a.y}
             x2={b.x}
             y2={b.y}
-            stroke="#2A4CFF"
+            stroke="#22D3EE"
             strokeWidth={1.25}
             strokeDasharray="4 4"
             initial={{ pathLength: 0, opacity: 0 }}
@@ -56,7 +56,7 @@ export default function SchematicDiagram() {
             cx={n.x}
             cy={n.y}
             r={5}
-            fill="#13151B"
+            fill="#F5F7FA"
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 0.4, delay: 0.2 + i * 0.15 }}
@@ -66,7 +66,7 @@ export default function SchematicDiagram() {
             cy={n.y}
             r={12}
             fill="none"
-            stroke="#2A4CFF"
+            stroke="#22D3EE"
             strokeWidth={1}
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 0.35 }}

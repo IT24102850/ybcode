@@ -1,9 +1,7 @@
-"use client";
-
-import { motion } from "framer-motion";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { work } from "@/lib/data";
+import WorkCard from "./WorkCard";
 
 export default function Work() {
   const featured = work.slice(0, 4);
@@ -28,26 +26,7 @@ export default function Work() {
 
       <div className="grid md:grid-cols-2 gap-px bg-ink/15">
         {featured.map((item, i) => (
-          <motion.div
-            key={item.slug}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.5, delay: i * 0.08 }}
-            className="bg-paper p-8 md:p-10 group cursor-default"
-          >
-            <div className="flex items-center justify-between mb-8">
-              <span className="eyebrow text-ink/40">{item.category}</span>
-              <span className="eyebrow text-ink/40">{item.year}</span>
-            </div>
-            <p className="eyebrow text-signal mb-2">{item.client}</p>
-            <h3 className="font-display font-bold text-2xl md:text-[1.7rem] leading-tight mb-4 group-hover:text-signal transition-colors">
-              {item.title}
-            </h3>
-            <p className="text-sm text-ink/60 leading-relaxed max-w-md">
-              {item.summary}
-            </p>
-          </motion.div>
+          <WorkCard key={item.slug} item={item} index={i} />
         ))}
       </div>
 

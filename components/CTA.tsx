@@ -10,7 +10,7 @@ export default function CTA() {
       </h2>
       <Link
         href="/contact"
-        className="mt-10 inline-flex items-center gap-2 bg-ink text-paper eyebrow px-8 py-4 hover:bg-signal transition-colors"
+        className="mt-10 inline-flex items-center gap-2 bg-signal text-paper eyebrow px-8 py-4 hover:bg-signal2 transition-colors"
       >
         Get a project estimate
         <ArrowUpRight size={14} />

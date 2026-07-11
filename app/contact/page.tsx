@@ -3,8 +3,8 @@ import Footer from "@/components/Footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact — Parallax",
-  description: "Start a project with Parallax.",
+  title: "Contact — YBCode",
+  description: "Start a project with YBCode.",
 };
 
 export default function ContactPage() {
@@ -25,8 +25,8 @@ export default function ContactPage() {
             </p>
 
             <div className="mt-12 space-y-1 eyebrow text-ink/50">
-              <p>hello@parallax.dev</p>
-              <p>Portland, Oregon</p>
+              <p>hello@ybcode.dev</p>
+              <p>Colombo, Sri Lanka</p>
             </div>
           </div>
 
@@ -82,7 +82,7 @@ export default function ContactPage() {
               </div>
               <button
                 type="submit"
-                className="inline-flex items-center gap-2 bg-ink text-paper eyebrow px-8 py-4 hover:bg-signal transition-colors"
+                className="inline-flex items-center gap-2 bg-signal text-paper eyebrow px-8 py-4 hover:bg-signal2 transition-colors"
               >
                 Send brief
               </button>

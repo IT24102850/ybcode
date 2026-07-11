@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { stats, founder } from "@/lib/data";
+import AnimatedCounter from "./AnimatedCounter";
 
 export default function Stats() {
   return (
@@ -15,9 +16,7 @@ export default function Stats() {
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.5, delay: i * 0.1 }}
           >
-            <p className="font-display font-bold text-5xl md:text-6xl tracking-tight text-signal">
-              {s.value}
-            </p>
+            <AnimatedCounter value={s.value} />
             <p className="eyebrow text-ink/50 mt-2">{s.label}</p>
           </motion.div>
         ))}

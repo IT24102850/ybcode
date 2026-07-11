@@ -30,9 +30,10 @@ export default function Services() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.5, delay: i * 0.1 }}
-            className="border-b border-r border-ink/15 last:border-r-0 p-8 md:p-10 group hover:bg-ink hover:text-paper transition-colors duration-300"
+            className="border-b border-r border-ink/15 last:border-r-0 p-8 md:p-10 group hover:bg-surface2 hover:-translate-y-1 transition-all duration-300 relative"
           >
-            <span className="eyebrow text-signal group-hover:text-signal">
+            <div className="absolute top-0 left-0 w-0 h-px bg-gradient-to-r from-signal to-signal2 group-hover:w-full transition-all duration-500" />
+            <span className="eyebrow text-signal">
               {s.index}
             </span>
             <h3 className="font-display font-bold text-2xl mt-6 mb-4">

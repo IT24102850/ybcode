@@ -1,28 +1,41 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
+const fontBody = Inter({
+  subsets: ["latin"],
+  variable: "--font-body",
+});
+
+const fontDisplay = localFont({
+  src: "./fonts/PPMori-SemiBold.woff2",
+  variable: "--font-display",
+});
+
 export const metadata: Metadata = {
-  title: "Parallax — Software Engineering Studio",
+  title: "ybcode - Digital Engineering Studio",
   description:
-    "Parallax designs and ships product engineering, cloud infrastructure, and applied AI systems for ambitious companies.",
+    "ybcode is a software studio that designs, builds, and operates product engineering, infrastructure, and applied AI systems.",
+  icons: {
+    icon: [
+      { url: "/favicon_io/favicon.ico", sizes: "any" },
+      { url: "/favicon_io/favicon-16x16.png", type: "image/png", sizes: "16x16" },
+      { url: "/favicon_io/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+    ],
+    apple: "/favicon_io/apple-touch-icon.png",
+  },
+  manifest: "/favicon_io/site.webmanifest",
 };
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode;
-}) {
+}>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className="font-body">{children}</body>
+    <html lang="en" className={`${fontBody.variable} ${fontDisplay.variable}`}>
+      <body className="bg-ink text-paper font-body">{children}</body>
     </html>
   );
 }

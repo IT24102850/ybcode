@@ -1,29 +1,22 @@
-import Nav from "@/components/Nav";
-import Footer from "@/components/Footer";
+import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import LogosMarquee from "@/components/LogosMarquee";
-import Services from "@/components/Services";
-import Process from "@/components/Process";
-import Work from "@/components/Work";
-import Stats from "@/components/Stats";
-import Testimonials from "@/components/Testimonials";
-import CTA from "@/components/CTA";
 
 export default function Home() {
   return (
     <>
-      <Nav />
+      <Header />
       <main>
         <Hero />
-        <LogosMarquee />
-        <Services />
-        <Process />
-        <Work />
-        <Stats />
-        <Testimonials />
-        <CTA />
+        {/* 
+          Future sections will be added here to build out the page.
+          This structure keeps the page clean and organized.
+          
+          Examples:
+          <Services />
+          <Work />
+          <Testimonials />
+        */}
       </main>
-      <Footer />
     </>
   );
 }

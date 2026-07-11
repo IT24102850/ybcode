@@ -4,8 +4,8 @@ import { work } from "@/lib/data";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Work — Parallax",
-  description: "Case studies from recent Parallax engagements.",
+  title: "Work — YBCode",
+  description: "Case studies from recent YBCode engagements.",
 };
 
 export default function WorkPage() {

@@ -8,12 +8,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        paper: "#F5F3EE", // Now used for light text
-        ink: "#13151B",   // Now used for dark backgrounds
-        signal: "#2A4CFF",
+        paper: "#0A0C10",
+        ink: "#F5F7FA",
+        signal: "#22D3EE",
+        signal2: "#7C6CFF",
         moss: "#3F6B52",
-        rule: "#2A2D33",  // A darker rule for borders
-        muted: "#A0A3A8", // A lighter muted color for secondary text
+        rule: "rgba(245,247,250,0.1)",
+        muted: "#8A93A3",
+        surface: "#12151C",
+        surface2: "#181C25",
       },
       fontFamily: {
         display: ["var(--font-display)", "sans-serif"],

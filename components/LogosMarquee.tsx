@@ -8,12 +8,12 @@ export default function LogosMarquee() {
       <p className="eyebrow text-center text-ink/40 mb-6">
         Trusted by engineering teams at
       </p>
-      <div className="relative flex overflow-hidden">
+      <div className="relative flex overflow-hidden marquee-mask">
         <div className="flex gap-16 animate-marquee whitespace-nowrap">
           {doubled.map((name, i) => (
             <span
               key={i}
-              className="font-display text-xl md:text-2xl text-ink/25 tracking-tight shrink-0"
+              className="font-display text-xl md:text-2xl text-ink/25 tracking-tight shrink-0 hover:text-signal transition-colors"
             >
               {name}
             </span>

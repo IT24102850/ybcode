@@ -155,7 +155,7 @@ export const testimonials = [
   },
   {
     quote:
-      "Parallax treats our roadmap like their own. Every recommendation came with a cost, a timeline, and a reason.",
+      "YBCode treats our roadmap like their own. Every recommendation came with a cost, a timeline, and a reason.",
     name: "Marcus Webb",
     role: "CTO, Auric Payments",
   },
@@ -180,10 +180,10 @@ export const testimonials = [
 ];
 
 export const founder = {
-  name: "Sam Whitfield",
+  name: "Yohan Bandara",
   role: "Founder & Principal Engineer",
   bio: [
-    "Sam started Parallax after a decade building infrastructure at companies that scaled faster than their systems could handle. The studio exists to close that gap for other teams before it becomes a crisis.",
+    "Yohan started YBCode after a decade building software for companies that scaled faster than their systems could handle. The studio exists to close that gap for other teams before it becomes a crisis.",
     "Every engagement is led hands-on: architecture reviews, code review, and production on-call. The team stays small enough that nothing ships without someone who understands the whole system signing off on it.",
   ],
 };

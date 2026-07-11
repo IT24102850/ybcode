@@ -5,7 +5,7 @@ import { process } from "@/lib/data";
 
 export default function Process() {
   return (
-    <section id="process" className="py-24 md:py-32 bg-ink text-paper">
+    <section id="process" className="py-24 md:py-32 bg-surface text-ink">
       <div className="max-w-content mx-auto px-6 md:px-10">
         <div className="mb-16 max-w-lg">
           <p className="eyebrow text-signal mb-4">Process</p>
@@ -24,11 +24,11 @@ export default function Process() {
               transition={{ duration: 0.5, delay: i * 0.12 }}
               className="pt-6 border-t border-paper/20"
             >
-              <span className="eyebrow text-paper/40">{p.index}</span>
+              <span className="eyebrow text-ink/40">{p.index}</span>
               <h3 className="font-display font-bold text-xl mt-4 mb-3">
                 {p.title}
               </h3>
-              <p className="text-sm text-paper/60 leading-relaxed">
+              <p className="text-sm text-ink/60 leading-relaxed">
                 {p.description}
               </p>
             </motion.div>
