@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
-import CustomCursor from "@/components/CustomCursor";
 import ScrollProgress from "@/components/ScrollProgress";
 import BackToTop from "@/components/BackToTop";
 
@@ -41,9 +40,7 @@ export default function RootLayout({
       <body className="bg-paper text-ink font-body">
         <div className="grain-far" aria-hidden="true" />
         <ScrollProgress />
-        <CustomCursor />
         {children}
-        <BackToTop />
         <div className="page-vignette" aria-hidden="true" />
       </body>
     </html>

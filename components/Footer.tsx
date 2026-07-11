@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { MessageSquare } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -44,6 +45,12 @@ export default function Footer() {
             <li><a href="#" className="hover:text-signal transition-colors">LinkedIn</a></li>
             <li><a href="#" className="hover:text-signal transition-colors">GitHub</a></li>
             <li><a href="#" className="hover:text-signal transition-colors">X / Twitter</a></li>
+            <li>
+              <a href="https://wa.me/94781814584" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-signal transition-colors">
+                <MessageSquare size={14} />
+                WhatsApp
+              </a>
+            </li>
           </ul>
         </div>
       </div>

@@ -2,13 +2,11 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import { products } from "@/lib/data";
 import ProductCard from "@/components/ProductCard";
-import ScrollRail from "@/components/ScrollRail";
 
 export default function ProductsPage() {
   return (
     <>
       <Nav />
-      <ScrollRail />
       <main className="pt-32 md:pt-40">
         <section className="pb-24 md:pb-32">
           <div className="max-w-content mx-auto px-6 md:px-10">

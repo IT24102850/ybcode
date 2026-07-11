@@ -8,13 +8,13 @@ import Stats from "@/components/Stats";
 import Testimonials from "@/components/Testimonials";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
-import ScrollRail from "@/components/ScrollRail";
+import FloatingWhatsAppButton from "@/components/FloatingWhatsAppButton";
+import BackToTopButton from "@/components/BackToTopButton";
 
 export default function Home() {
   return (
     <>
       <Nav />
-      <ScrollRail />
       <main>
         <Hero />
         <LogosMarquee />
@@ -26,6 +26,10 @@ export default function Home() {
         <CTA />
       </main>
       <Footer />
+      <div className="fixed bottom-4 right-4 z-[1000] flex flex-col items-center gap-4 md:bottom-6 md:right-6">
+        <BackToTopButton />
+        <FloatingWhatsAppButton />
+      </div>
     </>
   );
 }
