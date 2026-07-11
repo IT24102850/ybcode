@@ -26,6 +26,20 @@ export default function Hero() {
       ref={ref}
       className="relative pt-40 pb-32 md:pt-48 md:pb-40 overflow-hidden"
     >
+      <div className="absolute inset-0 -z-10">
+        <video
+          loop
+          muted
+          autoPlay
+          playsInline
+          aria-hidden="true"
+          className="w-full h-full object-cover"
+        >
+          <source src="/b.mp4" type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/20" />
+      </div>
+
       <motion.div
         style={{ y: blobY }}
         className="glow-blob w-[520px] h-[520px] bg-signal/20 -top-40 -left-40"
@@ -65,7 +79,8 @@ export default function Hero() {
               <TextReveal
                 as="span"
                 delay={0.15}
-                className="block bg-gradient-to-r from-signal to-signal2 bg-clip-text text-transparent"
+                className="white
+                "
               >
                 hold under load.
               </TextReveal>

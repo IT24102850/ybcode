@@ -12,10 +12,10 @@ export default function ProductsPage() {
       <main className="pt-32 md:pt-40">
         <section className="pb-24 md:pb-32">
           <div className="max-w-content mx-auto px-6 md:px-10">
-            <h1 className="font-display font-bold text-5xl md:text-7xl tracking-tight">
+            <h1 className="font-display font-bold text-5xl md:text-7xl tracking-tight text-white">
               Our Products
             </h1>
-            <p className="mt-6 text-lg text-muted max-w-2xl">
+            <p className="mt-6 text-lg text-white max-w-2xl">
               Discover the innovative tools, platforms, and systems we've engineered to solve complex challenges and drive growth.
             </p>
 
