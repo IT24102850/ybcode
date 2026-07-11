@@ -16,7 +16,7 @@ export default function Footer() {
           <p className="mt-4 text-sm text-ink/60 leading-relaxed">
             Colombo, Sri Lanka
             <br />
-            hello@ybcode.dev
+            <a href="mailto:ybcodetalk@gmail.com" className="hover:text-signal transition-colors">ybcodetalk@gmail.com</a>
           </p>
         </div>
 
