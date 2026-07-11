@@ -65,7 +65,7 @@ export default function Hero() {
               <TextReveal
                 as="span"
                 delay={0.15}
-                className="block"
+                className="block bg-gradient-to-r from-signal to-signal2 bg-clip-text text-transparent"
               >
                 hold under load.
               </TextReveal>

@@ -21,7 +21,6 @@ export default function Header() {
               alt="ybcode logo"
               width={28}
               height={28}
-              className="rounded-md"
             />
             <span className="font-display font-bold text-lg tracking-wide">
               ybcode
@@ -30,6 +29,7 @@ export default function Header() {
           <div className="hidden md:flex items-center gap-6 text-sm text-muted">
             <Link href="/services" className="hover:text-paper transition-colors">Services</Link>
             <Link href="/work" className="hover:text-paper transition-colors">Work</Link>
+            <Link href="/products" className="hover:text-paper transition-colors">Products</Link>
             <Link href="/about" className="hover:text-paper transition-colors">About</Link>
           </div>
           <Magnetic>

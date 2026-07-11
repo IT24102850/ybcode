@@ -1,5 +1,6 @@
 export const nav = [
   { label: "Work", href: "/work" },
+  { label: "Products", href: "/products" },
   { label: "Services", href: "/#services" },
   { label: "Process", href: "/#process" },
   { label: "About", href: "/#about" },
@@ -187,3 +188,78 @@ export const founder = {
     "Every engagement is led hands-on: architecture reviews, code review, and production on-call. The team stays small enough that nothing ships without someone who understands the whole system signing off on it.",
   ],
 };
+
+export const products = [
+  {
+    slug: "foldr",
+    name: "Foldr",
+    tagline: "PDF tools, without the upload anxiety",
+    description:
+      "Merge, split, compress, and watermark PDFs in the browser. Built as a real deployable product, not a demo — distinct paper-stack visual identity, fast processing, and a workflow that assumes people are moving between tools mid-task.",
+    stack: ["React", "Vite", "Node.js", "Express", "pdf-lib"],
+    status: "Live",
+    category: "Web App",
+    href: "#",
+    repo: "https://github.com/IT24102850",
+  },
+  {
+    slug: "flood-landslide-warning",
+    name: "Flood & Landslide Early Warning System",
+    tagline: "Predicting risk before the rain does",
+    description:
+      "An XGBoost-driven early warning dashboard for flood and landslide risk across Sri Lanka, with a glassmorphism UI and volumetric 3D cloud visualization rendered over live geospatial data. Reached 0.822 AUC-ROC and won 1st place at EMBED X 2025.",
+    stack: ["Streamlit", "XGBoost", "GeoPandas", "PyDeck", "Three.js"],
+    status: "1st Place — EMBED X 2025",
+    category: "ML / GeoAnalytics",
+    href: "#",
+    repo: "https://github.com/IT24102850",
+  },
+  {
+    slug: "uml-forge",
+    name: "UML Forge",
+    tagline: "PlantUML in, editable diagrams out",
+    description:
+      "A diagram editor that converts PlantUML into interactive, draw.io-style canvases. Custom parser, drag-and-drop shape palette, properties panel, and one-click export to image and PDF.",
+    stack: ["React", "React Flow", "dagre", "html-to-image", "jsPDF"],
+    status: "Live",
+    category: "Developer Tool",
+    href: "#",
+    repo: "https://github.com/IT24102850",
+  },
+  {
+    slug: "bordingbook",
+    name: "BordingBook",
+    tagline: "Finding student housing, without the group chats",
+    description:
+      "A full-stack boarding house platform for Sri Lankan students — listings, saved searches, a roommate-finder, and owner-side management tools, on a dark gradient UI with cyan and purple accents.",
+    stack: ["React", "Vite", "Node.js", "Express", "MongoDB"],
+    status: "In Development",
+    category: "Web App",
+    href: "#",
+    repo: "https://github.com/IT24102850",
+  },
+  {
+    slug: "docscanner",
+    name: "DocScanner",
+    tagline: "A CamScanner clone, built from the ground up",
+    description:
+      "A 13-screen document scanning app with edge detection, batch export, and a complete Zustand-driven state layer — built to understand every layer of a camera-first mobile product, not just wire one together.",
+    stack: ["React Native", "Expo", "Zustand"],
+    status: "Live",
+    category: "Mobile App",
+    href: "#",
+    repo: "https://github.com/IT24102850",
+  },
+  {
+    slug: "roommate-finder",
+    name: "Roommate Finder",
+    tagline: "Matching students to boarding, not just listings",
+    description:
+      "A five-screen roommate-matching module for a smart boarding booking app, with JWT-authenticated profiles and search built around real student constraints: currency in LKR, proximity to campus, shared move-in dates.",
+    stack: ["React Native", "Node.js", "Express", "MongoDB"],
+    status: "Prototype",
+    category: "Mobile App",
+    href: "#",
+    repo: "https://github.com/IT24102850",
+  },
+];
