@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import Magnetic from "./Magnetic";
 
@@ -14,8 +15,17 @@ export default function Header() {
     >
       <div className="max-w-content mx-auto px-6 md:px-10 py-4">
         <nav className="glass-nav flex items-center justify-between p-2 pl-6 rounded-lg border border-rule">
-          <Link href="/" className="font-display font-bold text-lg tracking-wide">
-            ybcode
+          <Link href="/" className="flex items-center gap-3">
+            <Image
+              src="/favicon_io/apple-touch-icon.png"
+              alt="ybcode logo"
+              width={28}
+              height={28}
+              className="rounded-md"
+            />
+            <span className="font-display font-bold text-lg tracking-wide">
+              ybcode
+            </span>
           </Link>
           <div className="hidden md:flex items-center gap-6 text-sm text-muted">
             <Link href="/services" className="hover:text-paper transition-colors">Services</Link>

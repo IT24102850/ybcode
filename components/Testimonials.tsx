@@ -2,18 +2,22 @@
 
 import { motion } from "framer-motion";
 import { testimonials } from "@/lib/data";
+import TextReveal from "./TextReveal";
+import { useSpotlight } from "@/lib/useSpotlight";
 
 export default function Testimonials() {
+  const spotlight = useSpotlight();
+
   return (
-    <section className="py-24 md:py-32 bg-surface text-ink overflow-hidden">
+    <section className="relative py-[120px] md:py-[180px] bg-surface text-ink overflow-hidden spotlight" {...spotlight}>
       <div className="max-w-content mx-auto px-6 md:px-10 mb-12">
         <p className="eyebrow text-signal mb-4">Client Notes</p>
         <h2 className="font-display font-bold text-4xl md:text-5xl tracking-tight max-w-xl">
-          We hear this a lot.
+          <TextReveal as="span">We hear this a lot.</TextReveal>
         </h2>
       </div>
 
-      <div className="max-w-content mx-auto px-6 md:px-10 grid md:grid-cols-3 gap-px bg-paper/10">
+      <div className="relative max-w-content mx-auto px-6 md:px-10 grid md:grid-cols-3 gap-px bg-paper/10">
         {testimonials.slice(0, 3).map((t, i) => (
           <motion.figure
             key={t.name}
@@ -21,7 +25,7 @@ export default function Testimonials() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.5, delay: i * 0.1 }}
-            className="bg-surface p-8 flex flex-col justify-between min-h-[240px]"
+            className="edge-light bg-surface p-8 flex flex-col justify-between min-h-[240px]"
           >
             <blockquote className="text-[0.95rem] leading-relaxed text-ink/85">
               &ldquo;{t.quote}&rdquo;

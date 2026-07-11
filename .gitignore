@@ -30,4 +30,6 @@ pnpm-debug.log*
 .DS_Store
 
 # Vite-specific cache
-.vite
+.vite-e 
+# Next.js build output
+.next

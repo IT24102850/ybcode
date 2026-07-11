@@ -112,3 +112,186 @@ body::before {
   background: #22d3ee;
   color: #0a0c10;
 }
+
+/* ---------------------------------------------------------------- */
+/* Award-tier layer: composition, light, and micro-interaction utils */
+/* ---------------------------------------------------------------- */
+
+/* Oversized, semi-transparent background word used behind key sections */
+.bg-word {
+  position: absolute;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(245, 247, 250, 0.06);
+  letter-spacing: -0.04em;
+  line-height: 0.8;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+  z-index: 0;
+}
+
+/* Directional light-source edge — top-left highlight, like light on glass */
+.edge-light {
+  position: relative;
+}
+.edge-light::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(
+    135deg,
+    rgba(245, 247, 250, 0.08) 0%,
+    transparent 22%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.edge-light:hover::before {
+  opacity: 1;
+}
+
+/* Section-level cursor spotlight for dark surfaces (JS sets --x / --y via SpotlightSection) */
+.spotlight {
+  position: relative;
+}
+.spotlight::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: var(--spotlight-opacity, 0);
+  background: radial-gradient(
+    360px circle at var(--x, 50%) var(--y, 50%),
+    rgba(34, 211, 238, 0.08),
+    transparent 65%
+  );
+  transition: opacity 0.3s ease;
+}
+
+/* Fill-sweep button — color wipes in from the click origin, not a flat swap */
+.fill-sweep {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.fill-sweep .fill-sweep-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: scale(0);
+  transform-origin: var(--sweep-x, 50%) var(--sweep-y, 50%);
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  border-radius: inherit;
+}
+.fill-sweep:hover .fill-sweep-bg {
+  transform: scale(2.6);
+}
+
+/* Vignette top/bottom so content emerges from and recedes into darkness */
+.page-vignette::before,
+.page-vignette::after {
+  content: "";
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 18vh;
+  pointer-events: none;
+  z-index: 2;
+}
+.page-vignette::before {
+  top: 0;
+  background: linear-gradient(to bottom, #0a0c10 0%, transparent 100%);
+}
+.page-vignette::after {
+  bottom: 0;
+  background: linear-gradient(to top, #0a0c10 0%, transparent 100%);
+}
+
+/* Far parallax grain layer — sits behind content, drifts slower than scroll */
+.grain-far {
+  position: fixed;
+  inset: -10% -10%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.4;
+  background: radial-gradient(
+      600px circle at 15% 20%,
+      rgba(34, 211, 238, 0.05),
+      transparent 60%
+    ),
+    radial-gradient(
+      500px circle at 85% 70%,
+      rgba(124, 108, 255, 0.05),
+      transparent 60%
+    );
+}
+
+/* Scroll rail — desktop-only wayfinding dots */
+.scroll-rail {
+  position: fixed;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 150;
+  display: none;
+  flex-direction: column;
+  gap: 18px;
+}
+@media (min-width: 1024px) {
+  .scroll-rail {
+    display: flex;
+  }
+}
+.scroll-rail button {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: rgba(245, 247, 250, 0.2);
+  transition: background 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+  padding: 0;
+  border: none;
+}
+.scroll-rail button.active {
+  background: #22d3ee;
+  transform: scale(1.4);
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.6);
+}
+
+/* Back-to-top progress ring */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 150;
+  width: 48px;
+  height: 48px;
+}
+
+/* Break a section out to true edge-to-edge width from inside a centered container */
+.full-bleed {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* Tabular figures for stats/data readouts — reads as "data" vs humanist body copy */
+.font-data {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fill-sweep .fill-sweep-bg {
+    transition: none;
+  }
+}
