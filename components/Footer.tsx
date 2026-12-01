@@ -57,7 +57,11 @@ export default function Footer() {
 
       <div className="max-w-content mx-auto px-6 md:px-10 py-6 border-t border-ink/10 flex flex-col md:flex-row justify-between gap-2 text-xs text-ink/40">
         <span>© 2026 YBCode. All rights reserved.</span>
-        <span>Built with Next.js</span>
+        <span>
+          <Link href="/privacy" className="hover:text-signal transition-colors">Privacy Policy</Link>
+          <span className="mx-2">·</span>
+          Built with Next.js
+        </span>
       </div>
     </footer>
   );
